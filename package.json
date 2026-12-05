@@ -1,0 +1,34 @@
+{
+  "name": "t3-personalized-council",
+  "version": "4.2.1",
+  "private": true,
+  "description": "Chat With AI Heroes — 利用者のAPIキーで相談・交互レビュー・指示書を作るローカルアプリ",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node --use-system-ca --disable-warning=ExperimentalWarning server/main.ts",
+    "build": "vite build --config web/vite.config.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p web/tsconfig.json",
+    "package:windows": "node scripts/package-desktop.mjs"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "electron": "44.7.2",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "typescript": "5.9",
+    "vite": "^8.3.4"
+  }
+}
